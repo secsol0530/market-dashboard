@@ -1,21 +1,21 @@
 {
-  "generatedAtUtc": "2026-12-18T02:59:14.290Z",
+  "generatedAtUtc": "2026-12-18T09:10:43.996Z",
   "disclaimer": "규칙기반 자동 수집 데이터입니다. 원인 분석·전략 해석은 포함하지 않습니다. 투자 조언 아님.",
   "indices": [
     {
       "code": "KOSPI",
       "name": "코스피",
-      "value": 5167.79,
-      "change": 14.13,
-      "changeRate": 0.27,
-      "direction": "up"
+      "value": 5150.48,
+      "change": -3.18,
+      "changeRate": -0.06,
+      "direction": "down"
     },
     {
       "code": "KOSDAQ",
       "name": "코스닥",
-      "value": 750.61,
-      "change": 7.15,
-      "changeRate": 0.96,
+      "value": 746.92,
+      "change": 3.46,
+      "changeRate": 0.47,
       "direction": "up"
     }
   ],
@@ -34,182 +34,182 @@
         {
           "code": "005930",
           "name": "삼성전자",
-          "price": 178850,
-          "change": -150,
-          "changeRate": -0.08
+          "price": 178000,
+          "change": -1000,
+          "changeRate": -0.56
         },
         {
           "code": "000660",
           "name": "SK하이닉스",
-          "price": 1223000,
-          "change": -1000,
-          "changeRate": -0.08
+          "price": 1226000,
+          "change": 2000,
+          "changeRate": 0.16
         }
       ],
-      "upCount": 0,
-      "downCount": 2,
-      "avgChangeRate": -0.08
+      "upCount": 1,
+      "downCount": 1,
+      "avgChangeRate": -0.2
     },
     "반도체소부장": {
       "constituents": [
         {
           "code": "084370",
           "name": "유진테크",
-          "price": 78300,
-          "change": -900,
-          "changeRate": -1.14
+          "price": 77800,
+          "change": -1400,
+          "changeRate": -1.77
         },
         {
           "code": "036930",
           "name": "주성엔지니어링",
-          "price": 152900,
-          "change": -1200,
-          "changeRate": -0.78
+          "price": 151800,
+          "change": -2300,
+          "changeRate": -1.49
         },
         {
           "code": "240810",
           "name": "원익IPS",
-          "price": 76400,
-          "change": -1000,
-          "changeRate": -1.29
+          "price": 75900,
+          "change": -1500,
+          "changeRate": -1.94
         }
       ],
       "upCount": 0,
       "downCount": 3,
-      "avgChangeRate": -1.07
+      "avgChangeRate": -1.7333333333333332
     },
     "물리적AI": {
       "constituents": [
         {
           "code": "277810",
           "name": "레인보우로보틱스",
-          "price": 535000,
-          "change": -17000,
-          "changeRate": -3.08
+          "price": 530000,
+          "change": -22000,
+          "changeRate": -3.99
         },
         {
           "code": "108860",
           "name": "셀바스AI",
-          "price": 8490,
-          "change": -10,
-          "changeRate": -0.12
+          "price": 8480,
+          "change": -20,
+          "changeRate": -0.24
         }
       ],
       "upCount": 0,
       "downCount": 2,
-      "avgChangeRate": -1.6
+      "avgChangeRate": -2.115
     },
     "2차전지": {
       "constituents": [
         {
           "code": "373220",
           "name": "LG에너지솔루션",
-          "price": 356000,
-          "change": -2500,
-          "changeRate": -0.7
+          "price": 353500,
+          "change": -5000,
+          "changeRate": -1.39
         },
         {
           "code": "006400",
           "name": "삼성SDI",
-          "price": 474500,
-          "change": 0,
-          "changeRate": 0
+          "price": 471000,
+          "change": -3500,
+          "changeRate": -0.74
         },
         {
           "code": "086520",
           "name": "에코프로",
-          "price": 72600,
-          "change": 700,
-          "changeRate": 0.97
+          "price": 72000,
+          "change": 100,
+          "changeRate": 0.14
         }
       ],
       "upCount": 1,
-      "downCount": 1,
-      "avgChangeRate": 0.09000000000000001
+      "downCount": 2,
+      "avgChangeRate": -0.6633333333333332
     },
     "바이오": {
       "constituents": [
         {
           "code": "207940",
           "name": "삼성바이오로직스",
-          "price": 1377000,
-          "change": -28000,
-          "changeRate": -1.99
+          "price": 1379000,
+          "change": -26000,
+          "changeRate": -1.85
         },
         {
           "code": "068270",
           "name": "셀트리온",
-          "price": 211000,
-          "change": -2500,
-          "changeRate": -1.17
+          "price": 211500,
+          "change": -2000,
+          "changeRate": -0.94
         }
       ],
       "upCount": 0,
       "downCount": 2,
-      "avgChangeRate": -1.58
+      "avgChangeRate": -1.395
     },
     "건설": {
       "constituents": [
         {
           "code": "000720",
           "name": "현대건설",
-          "price": 81400,
-          "change": 4700,
-          "changeRate": 6.13
+          "price": 81000,
+          "change": 4300,
+          "changeRate": 5.61
         },
         {
           "code": "028260",
           "name": "삼성물산",
-          "price": 295500,
-          "change": 2500,
-          "changeRate": 0.85
+          "price": 296500,
+          "change": 3500,
+          "changeRate": 1.19
         }
       ],
       "upCount": 2,
       "downCount": 0,
-      "avgChangeRate": 3.4899999999999998
+      "avgChangeRate": 3.4000000000000004
     },
     "양자": {
       "constituents": [
         {
           "code": "030530",
           "name": "원익큐엔씨",
-          "price": 30200,
-          "change": -300,
-          "changeRate": -0.98
+          "price": 30050,
+          "change": -450,
+          "changeRate": -1.48
         },
         {
           "code": "010470",
           "name": "아이씨디",
-          "price": 5580,
-          "change": -10,
-          "changeRate": -0.18
+          "price": 5600,
+          "change": 10,
+          "changeRate": 0.18
         }
       ],
-      "upCount": 0,
-      "downCount": 2,
-      "avgChangeRate": -0.58
+      "upCount": 1,
+      "downCount": 1,
+      "avgChangeRate": -0.65
     },
     "배당주": {
       "constituents": [
         {
           "code": "005490",
           "name": "POSCO홀딩스",
-          "price": 275000,
-          "change": 5000,
-          "changeRate": 1.85
+          "price": 274500,
+          "change": 4500,
+          "changeRate": 1.67
         },
         {
           "code": "032830",
           "name": "삼성생명",
-          "price": 262500,
-          "change": 500,
-          "changeRate": 0.19
+          "price": 265000,
+          "change": 3000,
+          "changeRate": 1.15
         }
       ],
       "upCount": 2,
       "downCount": 0,
-      "avgChangeRate": 1.02
+      "avgChangeRate": 1.41
     }
   }
 }
